@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.LlamaChat" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F8FAFD</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
